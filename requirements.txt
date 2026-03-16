@@ -1,0 +1,10 @@
+py-cord[voice]
+PyNaCl
+deepgram-sdk==3.11.0
+supabase
+pydub
+numpy
+silero-vad
+torch
+torchaudio
+python-dotenv
